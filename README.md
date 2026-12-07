@@ -6,7 +6,7 @@ Passionate about frontend development, UI/UX design, and learning new technologi
 
 Currently focused on Vue.js, personal projects, and growing my skills through my apprenticeship.
 
-💬 Cars • Motorcycles • Drawing • Frontend Development
+💬 Cars • Motorcycles • Drawing • Frontend Development 
 
 ⚡ I can sketch a motorcycle faster than I can write a `for` loop.
 
